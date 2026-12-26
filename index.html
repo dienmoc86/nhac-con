@@ -32,7 +32,16 @@ p,ul{margin:8px 0}li{margin:5px 0}.nho{color:#4b5870;font-size:15px}
 <li>Dữ liệu được lưu trên máy của con.</li>
 <li>Chỉ những điện thoại hoặc trình duyệt mà bố mẹ đã kết nối bằng mã 6 số, trong cùng mạng Wi-Fi, mới xem được. Các máy đó lưu lại số liệu của lần xem gần nhất.</li>
 <li>Dữ liệu đi thẳng giữa hai máy trong mạng Wi-Fi nhà và chưa được app mã hoá thêm. Vì vậy chỉ nên kết nối trong mạng Wi-Fi bạn tin tưởng.</li>
-<li>Người làm app không có máy chủ và không nhận được dữ liệu nào của gia đình bạn.</li>
+<li>Người làm app không đọc được dữ liệu nào của gia đình bạn.</li>
+</ul>
+
+<h2>Điều khiển tivi khi bố mẹ không ở nhà</h2>
+<p>Bố mẹ có thể dùng app này để điều khiển tivi có cài Nhắc Con. Khi điện thoại của bố mẹ không ở cùng Wi-Fi với tivi, app nói chuyện với tivi qua một trạm chuyển tin trên mạng, do người làm app đặt tại Cloudflare.</p>
+<ul>
+<li>Lệnh và số liệu được mã hoá ngay trên điện thoại của bố mẹ và trên tivi. Người làm app và Cloudflare không đọc được nội dung, và trạm không lưu lại.</li>
+<li>Để chuyển tin, trạm thấy địa chỉ mạng (IP) của điện thoại và của tivi, giờ gửi và độ dài gói tin.</li>
+<li>Bạn tắt được việc này trên tivi: mở Cài đặt của Nhắc Con, dòng “Bố mẹ điều khiển khi ra ngoài”.</li>
+<li>Dữ liệu trên điện thoại hoặc máy tính bảng của con không đi qua trạm này.</li>
 </ul>
 
 <h2>Chia sẻ với bên khác</h2>
@@ -47,7 +56,7 @@ p,ul{margin:8px 0}li{margin:5px 0}.nho{color:#4b5870;font-size:15px}
 <li><b>Trên máy của con:</b> gỡ app Nhắc Con. Toàn bộ dữ liệu trên máy đó bị xoá, gồm tên con, tên máy, thời gian dùng máy, quy tắc, lời nhắn, việc nhà và nhật ký.</li>
 <li><b>Trên điện thoại của bố mẹ:</b> xoá máy của con khỏi danh sách, hoặc gỡ app. Số liệu đã lưu ở đó cũng mất.</li>
 </ul>
-<p>Sau khi xoá, không còn bản nào được giữ lại ở nơi khác, vì người làm app không có máy chủ và app không sao lưu dữ liệu lên mạng.</p>
+<p>Sau khi xoá, không còn bản nào được giữ lại ở nơi khác, vì trạm chuyển tin không lưu nội dung và app không sao lưu dữ liệu lên mạng.</p>
 
 <h2>Liên hệ</h2>
 <p>Có câu hỏi về quyền riêng tư, bạn gửi email theo địa chỉ của nhà phát triển ghi trên trang Nhắc Con ở CH Play.</p>
