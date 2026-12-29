@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn cài Nhắc Con để quản lý điện thoại, máy tính bảng của con</title>
+<meta name="description" content="Hướng dẫn từng bước, có hình: cài Nhắc Con lên điện thoại, máy tính bảng Android của con, cài lên điện thoại của bố mẹ và kết nối hai máy.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#1b2433;font:17px/1.6 -apple-system,Roboto,"Segoe UI",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 56px}
+h1{font-size:28px;line-height:1.25;margin:0 0 8px}h2{font-size:22px;line-height:1.3;margin:0 0 8px}h3{font-size:18px;line-height:1.35;margin:22px 0 6px}
+p{margin:0 0 10px}a{color:#0c7d69}b{font-weight:650}
+section{background:#fff;border:1px solid #d5dde5;border-radius:14px;padding:20px 22px;margin:16px 0}
+.so{display:inline-block;background:#0c7d69;color:#fff;border-radius:999px;font-size:14px;font-weight:700;padding:2px 12px;margin-bottom:8px}
+.ba{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}.ba a{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #b9c4cf;border-radius:12px;padding:12px 14px;text-decoration:none;color:#1b2433;font-weight:600}
+.ba i{flex:none;width:32px;height:32px;border-radius:50%;background:#0c7d69;color:#fff;font-style:normal;display:grid;place-items:center}
+ul{margin:8px 0 10px;padding-left:22px}li{margin:6px 0}
+ol.buoc{list-style:none;counter-reset:b;margin:14px 0 0;padding:0}ol.buoc>li{counter-increment:b;position:relative;padding:0 0 6px 46px;margin:0 0 18px}
+ol.buoc>li::before{content:counter(b);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:#e2f1ee;color:#0a6656;font-weight:700;display:grid;place-items:center}
+ol.con{margin:8px 0;padding-left:22px}ol.con>li{margin:0 0 14px}
+.anh{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 6px}.anh figure{margin:0;flex:0 1 210px;max-width:calc(50% - 6px)}.anh.mot figure{max-width:min(240px,72%)}
+.anh img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #c3ced8;background:#0b3b38}
+figcaption{font-size:14px;line-height:1.4;color:#4b5870;margin-top:6px;text-align:center}
+.luuy,.ghi{border-radius:10px;padding:10px 14px;margin:12px 0;font-size:16px}.luuy{background:#fff6dc;border:1px solid #e6cf85}.ghi{background:#eef5f3;border:1px solid #cbe0da}
+.hang{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.nut{display:inline-block;background:#0c7d69;color:#fff;border:1px solid #0c7d69;font-weight:600;text-decoration:none;border-radius:10px;padding:11px 18px}
+.nut.phu{background:#fff;color:#1b2433;border-color:#b9c4cf}a:focus-visible{outline:3px solid #7cc7b8;outline-offset:2px}
+.nho{color:#4b5870;font-size:15px}.dc{font-weight:650;overflow-wrap:anywhere}
+@media (max-width:480px){main{padding:22px 14px 48px}section{padding:18px 16px}.nut{width:100%;text-align:center}ol.buoc>li{padding-left:42px}ol.buoc>li>.anh{margin-left:-42px}ol.con>li>.anh{margin-left:-64px}}
+</style>
+</head>
+<body><main>
+<h1>Cài Nhắc Con để quản lý điện thoại, máy tính bảng của con</h1>
+<p>Trang này chỉ từng bước, có hình. Bạn làm ba việc theo thứ tự:</p>
+<ol class="ba">
+<li><a href="#may-con"><i>1</i>Cài Nhắc Con lên máy của con</a></li>
+<li><a href="#bo-me"><i>2</i>Cài Nhắc Con lên điện thoại của bố mẹ</a></li>
+<li><a href="#ket-noi"><i>3</i>Kết nối hai máy với nhau</a></li>
+</ol>
+
+<section id="can-co"><h2>Bạn cần có</h2>
+<ul>
+<li><b>Máy của con:</b> điện thoại hoặc máy tính bảng chạy Android 8 trở lên.</li>
+<li><b>Điện thoại của bố mẹ:</b> iPhone (iOS 17 trở lên) hoặc điện thoại Android 8 trở lên.</li>
+<li><b>Wi-Fi ở nhà:</b> lúc kết nối lần đầu, hai máy phải vào cùng một mạng Wi-Fi.</li>
+</ul>
+<p class="luuy"><b>Con dùng iPhone hoặc iPad?</b> Nhắc Con hiện chưa quản lý được iPhone, iPad của con. Xem <a href="#iphone-ipad">mục gần cuối trang</a>.</p>
+<p class="nho">Bấm vào hình nào cũng mở được hình to. Hình chụp trên máy Android gốc; máy Samsung, Xiaomi, Oppo có thể ghi tên nút hơi khác nhưng ý nghĩa vẫn vậy.</p>
+</section>
+<section id="may-con"><span class="so">Việc 1</span><h2>Cài Nhắc Con lên máy của con</h2>
+<p>Bố mẹ cầm máy của con và làm các bước sau. Máy tính bảng làm y như điện thoại.</p>
+<ol class="buoc">
+<li><b>Tải app.</b> Trên máy của con, mở trình duyệt Chrome, vào trang <span class="dc">dienmoc86.github.io/nhac-con/tai-ve.html</span>. Kéo xuống mục <b>Điện thoại, máy tính bảng Android</b> rồi bấm <b>Tải app cho Android</b>.
+<div class="hang"><a class="nut phu" href="tai-ve.html#dien-thoai">Đang xem bằng máy của con? Mở trang tải</a></div>
+<div class="anh mot"><figure><a href="hd/tai-1.webp"><img src="hd/tai-1.webp" width="540" height="1132" alt="Trang tải Nhắc Con, mục Điện thoại, máy tính bảng Android, nút Tải app cho Android được khoanh đỏ" loading="lazy"></a><figcaption>Bấm Tải app cho Android</figcaption></figure></div></li>
+
+<li><b>Đồng ý tải.</b> Chrome hỏi “Tệp có thể gây hại”: bấm <b>Vẫn tải xuống</b>. Chrome hỏi câu này với mọi tệp cài app. Bạn chỉ nên tải từ đúng trang ở bước 1.
+<div class="anh mot"><figure><a href="hd/tai-2.webp"><img src="hd/tai-2.webp" width="540" height="1132" alt="Chrome hỏi Tệp có thể gây hại, bạn vẫn muốn tải tệp cài Nhắc Con xuống, nút Vẫn tải xuống được khoanh đỏ" loading="lazy"></a><figcaption>Bấm Vẫn tải xuống</figcaption></figure></div></li>
+
+<li><b>Mở tệp vừa tải.</b> Bấm dấu <b>⋮</b> ở góc trên bên phải của Chrome, chọn <b>Tệp đã tải xuống</b>, rồi bấm vào tệp <b>NhacCon-dien-thoai-2.5.apk</b>. Nếu Chrome hiện sẵn chữ <b>Mở</b> ở cuối màn hình thì bấm vào đó cũng được.
+<div class="anh"><figure><a href="hd/tai-2b.webp"><img src="hd/tai-2b.webp" width="540" height="1132" alt="Bảng chọn của Chrome, dòng Tệp đã tải xuống được khoanh đỏ" loading="lazy"></a><figcaption>Bấm ⋮ rồi chọn Tệp đã tải xuống</figcaption></figure><figure><a href="hd/tai-3.webp"><img src="hd/tai-3.webp" width="540" height="1132" alt="Danh sách Tệp đã tải xuống của Chrome, tệp cài Nhắc Con được khoanh đỏ" loading="lazy"></a><figcaption>Bấm vào tệp vừa tải</figcaption></figure></div></li>
+
+<li><b>Cho phép cài.</b> Máy báo chưa được phép cài app từ nguồn này: bấm <b>Cài đặt</b>, gạt bật <b>Cho phép từ nguồn này</b>, rồi bấm nút quay lại.
+<div class="anh"><figure><a href="hd/tai-4.webp"><img src="hd/tai-4.webp" width="540" height="1132" alt="Hộp báo: điện thoại hiện không được phép cài đặt các ứng dụng không xác định từ nguồn này, nút Cài đặt được khoanh đỏ" loading="lazy"></a><figcaption>Bấm Cài đặt</figcaption></figure><figure><a href="hd/tai-5.webp"><img src="hd/tai-5.webp" width="540" height="1132" alt="Trang Cài ứng dụng không rõ nguồn của Chrome, nút gạt Cho phép từ nguồn này đã bật và được khoanh đỏ" loading="lazy"></a><figcaption>Gạt bật Cho phép từ nguồn này</figcaption></figure></div></li>
+
+<li><b>Cài và mở.</b> Máy hỏi “Bạn có muốn cài đặt ứng dụng này không?”: bấm <b>Cài đặt</b>. Cài xong bấm <b>Mở</b>. Không thấy câu hỏi này thì mở lại tệp như ở bước 3.
+<div class="anh mot"><figure><a href="hd/tai-6.webp"><img src="hd/tai-6.webp" width="540" height="1132" alt="Hộp hỏi Nhắc Con: Bạn có muốn cài đặt ứng dụng này không, nút Cài đặt được khoanh đỏ" loading="lazy"></a><figcaption>Bấm Cài đặt, xong thì bấm Mở</figcaption></figure></div>
+<p class="luuy"><b>Google Play Protect cảnh báo?</b> Đó là vì tệp này tải ngoài CH Play. Chỉ cài tiếp khi bạn tải tệp từ đúng trang ở bước 1. Muốn cài tiếp, chọn <b>Thông tin chi tiết</b> rồi <b>Vẫn cài đặt</b>.</p></li>
+
+<li><b>Chọn Máy của con.</b> Nhắc Con hỏi “Máy này là của ai?”: chọn <b>Máy của con</b>. Muốn đổi tiếng thì bấm nút có hình quả địa cầu.
+<div class="anh mot"><figure><a href="hd/con-1.webp"><img src="hd/con-1.webp" width="540" height="1132" alt="Màn hình Nhắc Con hỏi Máy này là của ai, lựa chọn Máy của con được khoanh đỏ, bên dưới là Máy của bố mẹ" loading="lazy"></a><figcaption>Chọn Máy của con</figcaption></figure></div></li>
+
+<li><b>Đặt giờ cho con.</b> Đọc trang giới thiệu rồi bấm <b>Tôi là bố mẹ, tôi đồng ý</b>. Nhập tên con, bấm <b>Tiếp</b>. Chọn số giờ mỗi ngày, cách xử lý khi hết giờ và giờ ngủ, rồi bấm <b>Tiếp</b>. Các số này sau đổi lại được.
+<div class="anh mot"><figure><a href="hd/con-2.webp"><img src="hd/con-2.webp" width="540" height="1132" alt="Bước 2 trên 3: mỗi ngày con được dùng bao lâu, khi hết giờ thì khoá máy hay chỉ nhắc, giờ ngủ từ 21:30 đến 06:30, nút Tiếp được khoanh đỏ" loading="lazy"></a><figcaption>Chọn số giờ, giờ ngủ rồi bấm Tiếp</figcaption></figure></div>
+<p class="luuy"><b>Cài vào buổi tối?</b> Giờ ngủ đặt sẵn từ 21:30 đến 06:30. Nếu đang trong khoảng đó, máy sẽ khoá ngay khi cài xong. Muốn chưa khoá thì đổi giờ hoặc tạm chọn <b>Tắt</b>.</p></li>
+
+<li><b>Bật các quyền.</b> Bấm <b>Bật</b> ở từng dòng, máy mở đúng trang cần bật. Bật xong mỗi quyền thì bấm nút quay lại của máy để về Nhắc Con. Hai dòng đầu là bắt buộc, ba dòng sau nên bật hết.
+<div class="anh mot"><figure><a href="hd/quyen-0.webp"><img src="hd/quyen-0.webp" width="540" height="1132" alt="Bước 3 trên 3, Cho phép Nhắc Con làm việc: năm dòng quyền, mỗi dòng có nút Bật, nút Bật đầu tiên được khoanh đỏ" loading="lazy"></a><figcaption>Bấm Bật ở từng dòng</figcaption></figure></div>
+<ol class="con" type="a">
+<li><b>Xem thời gian dùng app:</b> gạt bật <b>Cho phép truy cập dữ liệu sử dụng</b>. Máy Samsung ghi là <b>Cho phép theo dõi sử dụng</b>.
+<div class="anh mot"><figure><a href="hd/quyen-1.webp"><img src="hd/quyen-1.webp" width="540" height="1132" alt="Trang quyền truy cập dữ liệu sử dụng của Nhắc Con, nút gạt Cho phép truy cập dữ liệu sử dụng được khoanh đỏ" loading="lazy"></a><figcaption>Gạt bật nút này</figcaption></figure></div></li>
+<li><b>Hiện đè lên app khác:</b> bấm vào <b>Nhắc Con</b> trong danh sách, rồi gạt bật <b>Cho phép hiện trên các ứng dụng khác</b>. Máy Samsung ghi là <b>Cấp quyền</b>.
+<div class="anh"><figure><a href="hd/quyen-2.webp"><img src="hd/quyen-2.webp" width="540" height="1132" alt="Danh sách Hiện trên các ứng dụng khác, dòng Nhắc Con được khoanh đỏ" loading="lazy"></a><figcaption>Bấm vào Nhắc Con</figcaption></figure><figure><a href="hd/quyen-2b.webp"><img src="hd/quyen-2b.webp" width="540" height="1132" alt="Trang Hiện trên các ứng dụng khác của Nhắc Con, nút gạt đã bật và được khoanh đỏ" loading="lazy"></a><figcaption>Gạt bật nút này</figcaption></figure></div></li>
+<li><b>Chống gỡ:</b> bấm <b>Kích hoạt ứng dụng quản trị thiết bị này</b>. Máy Samsung: bấm <b>Bật</b> ở góc dưới bên phải.
+<div class="anh mot"><figure><a href="hd/quyen-3.webp"><img src="hd/quyen-3.webp" width="540" height="1132" alt="Trang Kích hoạt ứng dụng quản trị thiết bị cho Nhắc Con, dòng Kích hoạt ứng dụng quản trị thiết bị này được khoanh đỏ" loading="lazy"></a><figcaption>Bấm dòng Kích hoạt</figcaption></figure></div></li>
+<li><b>Gửi thông báo:</b> bấm <b>Cho phép</b>. <b>Luôn chạy ngầm:</b> bấm <b>Cho phép</b>.
+<div class="anh"><figure><a href="hd/quyen-4.webp"><img src="hd/quyen-4.webp" width="540" height="1132" alt="Hộp hỏi Cho phép Nhắc Con gửi thông báo cho bạn, nút Cho phép được khoanh đỏ" loading="lazy"></a><figcaption>Thông báo: bấm Cho phép</figcaption></figure><figure><a href="hd/quyen-5.webp"><img src="hd/quyen-5.webp" width="540" height="1132" alt="Hộp hỏi Cho phép ứng dụng luôn chạy trong nền, nút Cho phép được khoanh đỏ" loading="lazy"></a><figcaption>Chạy ngầm: bấm Cho phép</figcaption></figure></div></li>
+</ol>
+<p>Cả năm dòng hiện <b>✓ Đã bật</b> thì bấm <b>Xong</b>.</p>
+<div class="anh mot"><figure><a href="hd/quyen-6.webp"><img src="hd/quyen-6.webp" width="540" height="1132" alt="Năm dòng quyền đều hiện Đã bật, nút Xong được khoanh đỏ" loading="lazy"></a><figcaption>Đủ năm dòng Đã bật, bấm Xong</figcaption></figure></div>
+<p class="luuy"><b>Máy báo “Cài đặt bị hạn chế”?</b> Có thể gặp trên Android 13 trở lên. Bấm vào dòng chữ vàng ở cuối màn hình Nhắc Con và làm theo hướng dẫn ở đó.</p></li>
+
+<li><b>Xong phần máy của con.</b> Nhắc Con báo <b>Xong rồi!</b>, bắt đầu đếm giờ, và hiện <b>mã QR</b> cùng <b>mã 6 số</b> để kết nối. Để nguyên màn hình này, cầm điện thoại của bố mẹ lên và làm tiếp việc 2.
+<div class="anh mot"><figure><a href="hd/con-3.webp"><img src="hd/con-3.webp" width="540" height="1132" alt="Màn hình Xong rồi trên máy của con: mã QR, dòng chữ chọn máy này trong danh sách rồi nhập mã 976 819, và nút Đặt mã PIN trên máy này" loading="lazy"></a><figcaption>Máy của con hiện mã QR và mã 6 số</figcaption></figure></div></li>
+</ol>
+</section>
+<section id="bo-me"><span class="so">Việc 2</span><h2>Cài Nhắc Con lên điện thoại của bố mẹ</h2>
+<h3>Bố mẹ dùng iPhone</h3>
+<p>Bấm nút dưới đây bằng iPhone để mở App Store, tải Nhắc Con rồi mở app. App miễn phí, cần iOS 17 trở lên.</p>
+<div class="hang"><a class="nut" href="https://apps.apple.com/app/id6849786831">Tải trên App Store</a></div>
+<ul class="nho"><li>App mới lên nên tìm tên “Nhắc Con” trong App Store có thể chưa ra. Hãy bấm nút trên.</li><li>App chưa có trên App Store ở châu Âu và Trung Quốc.</li></ul>
+<h3>Bố mẹ dùng điện thoại Android</h3>
+<p>Tải và cài cùng một tệp như ở việc 1, từ bước 1 đến bước 5. Mở app, ở câu hỏi “Máy này là của ai?” chọn <b>Máy của bố mẹ</b>.</p>
+<div class="anh mot"><figure><a href="hd/bome-1.webp"><img src="hd/bome-1.webp" width="540" height="1132" alt="Màn hình Nhắc Con hỏi Máy này là của ai, lựa chọn Máy của bố mẹ được khoanh đỏ" loading="lazy"></a><figcaption>Trên máy bố mẹ: chọn Máy của bố mẹ</figcaption></figure></div>
+</section>
+<section id="ket-noi"><span class="so">Việc 3</span><h2>Kết nối hai máy với nhau</h2>
+<p>Cho hai máy vào <b>cùng một mạng Wi-Fi</b>. Máy của con đang hiện mã QR và mã 6 số, ở màn hình <b>Xong rồi!</b>. Mã 6 số tự đổi sau 5 phút, bạn cứ nhập mã đang hiện.</p>
+<p>Lỡ tắt mất màn hình có mã? Xem <a href="#lay-ma">cách lấy mã mới</a>.</p>
+<div class="hang"><a class="nut phu" href="#ket-noi-iphone">Bố mẹ dùng iPhone</a><a class="nut phu" href="#ket-noi-android">Bố mẹ dùng Android</a></div>
+
+<h3 id="ket-noi-iphone">Bố mẹ dùng iPhone</h3>
+<ol class="buoc">
+<li>Mở Nhắc Con trên iPhone. Nếu iPhone hỏi cho Nhắc Con tìm thiết bị trong mạng cục bộ, bấm <b>Cho phép</b>. Kéo xuống mục <b>Máy có Nhắc Con</b> và bấm dòng bắt đầu bằng chữ <b>Kết nối</b>.
+<div class="anh mot"><figure><a href="hd/ip-1.webp"><img src="hd/ip-1.webp" width="540" height="1174" alt="Màn hình đầu của Nhắc Con trên iPhone, trong mục Máy có Nhắc Con, dòng Kết nối Điện thoại của Bi được khoanh đỏ" loading="lazy"></a><figcaption>Bấm dòng Kết nối…</figcaption></figure></div></li>
+<li>iPhone tự tìm thấy máy của con. Bấm chọn tên máy đó, rồi nhập <b>6 số</b> đang hiện trên máy của con. Chọn bạn là <b>Bố</b> hay <b>Mẹ</b> và bấm <b>Kết nối</b>.
+<div class="anh"><figure><a href="hd/ip-2.webp"><img src="hd/ip-2.webp" width="540" height="1174" alt="Bảng Kết nối trên iPhone, danh sách Máy có Nhắc Con ở nhà có Điện thoại của Bi được khoanh đỏ" loading="lazy"></a><figcaption>Chọn máy của con</figcaption></figure><figure><a href="hd/ip-3.webp"><img src="hd/ip-3.webp" width="540" height="1174" alt="Bảng Kết nối trên iPhone, ô Mã trên máy của con đã nhập 704371 và được khoanh đỏ" loading="lazy"></a><figcaption>Nhập 6 số trên máy của con</figcaption></figure></div></li>
+<li>Máy của con báo <b>✓ Đã kết nối</b>. Trên máy của con, bấm <b>Đặt mã PIN trên máy này</b> rồi nhập 6 số, hai lần. Đây là mã PIN của bố mẹ, dùng để mở phần Bố mẹ trên máy của con. Đừng cho con biết.
+<div class="anh"><figure><a href="hd/pin-1.webp"><img src="hd/pin-1.webp" width="540" height="1132" alt="Máy của con báo Đã kết nối, còn thiếu mã PIN của bố mẹ, nút Đặt mã PIN trên máy này được khoanh đỏ" loading="lazy"></a><figcaption>Trên máy của con: bấm Đặt mã PIN</figcaption></figure><figure><a href="hd/pin-2.webp"><img src="hd/pin-2.webp" width="540" height="1132" alt="Màn hình Đặt mã PIN của bố mẹ trên máy của con, bàn phím số" loading="lazy"></a><figcaption>Nhập 6 số, hai lần</figcaption></figure></div></li>
+<li>Xong. iPhone hiện bảng điều khiển máy của con.
+<div class="anh mot"><figure><a href="hd/ip-4.webp"><img src="hd/ip-4.webp" width="540" height="1174" alt="Bảng điều khiển Điện thoại của Bi trên iPhone: hôm nay đã dùng 0 phút, còn 2 giờ, các nút Thêm giờ, Khoá máy, Tạm nghỉ, Nhắn con" loading="lazy"></a><figcaption>iPhone đã kết nối với máy của con</figcaption></figure></div></li>
+</ol>
+<p class="ghi">Bản iPhone đang có trên App Store kết nối bằng mã 6 số, chưa quét mã QR.</p>
+
+<h3 id="ket-noi-android">Bố mẹ dùng điện thoại Android</h3>
+<ol class="buoc">
+<li>Mở Nhắc Con trên điện thoại của bố mẹ. Máy của con tự hiện ở mục <b>Tìm thấy trong Wi-Fi nhà mình</b>. Bạn chọn một trong hai cách dưới đây.
+<div class="anh mot"><figure><a href="hd/bome-2.webp"><img src="hd/bome-2.webp" width="540" height="1132" alt="Nhắc Con trên máy bố mẹ: mục Tìm thấy trong Wi-Fi nhà mình có Điện thoại của Bi, bên dưới là nút Quét mã QR, cả hai được khoanh đỏ" loading="lazy"></a><figcaption>Bấm Quét mã QR, hoặc bấm vào tên máy của con</figcaption></figure></div></li>
+<li><b>Cách 1, quét mã QR.</b> Bấm <b>Quét mã QR</b>, cho phép dùng camera, rồi đưa camera vào mã QR trên máy của con. App hiện tên máy của con: nhập tên của bố mẹ, tạo <b>mã PIN 6 số</b> của bố mẹ, rồi bấm <b>Kết nối</b>. Mã PIN dùng để mở phần Bố mẹ trên máy của con, đừng cho con biết.
+<div class="anh mot"><figure><a href="hd/bome-quet.webp"><img src="hd/bome-quet.webp" width="540" height="1132" alt="Hình minh hoạ màn hình Quét mã QR: khung camera đang nhìn vào mã QR trên máy của con" loading="lazy"></a><figcaption>Đưa camera vào mã QR trên máy của con (hình minh hoạ)</figcaption></figure></div></li>
+<li><b>Cách 2, nhập mã 6 số.</b> Dùng khi không quét được. Bấm vào tên máy của con, nhập <b>6 số</b> đang hiện trên máy của con và tên của bố mẹ, rồi bấm <b>Kết nối</b>. Sau đó trên máy của con, bấm <b>Đặt mã PIN trên máy này</b> và nhập 6 số, hai lần.
+<div class="anh"><figure><a href="hd/bome-3.webp"><img src="hd/bome-3.webp" width="540" height="1132" alt="Màn hình Kết nối với Điện thoại của Bi trên máy bố mẹ, ô mã đã nhập 976819 và được khoanh đỏ, bên dưới là ô tên của bố mẹ và nút Kết nối" loading="lazy"></a><figcaption>Nhập 6 số trên máy của con</figcaption></figure><figure><a href="hd/pin-1.webp"><img src="hd/pin-1.webp" width="540" height="1132" alt="Máy của con báo Đã kết nối, còn thiếu mã PIN của bố mẹ, nút Đặt mã PIN trên máy này được khoanh đỏ" loading="lazy"></a><figcaption>Trên máy của con: bấm Đặt mã PIN</figcaption></figure></div></li>
+<li>Xong. Máy của con hiện ở mục <b>Các máy của con</b>. Bấm vào đó để xem và chỉnh.
+<div class="anh mot"><figure><a href="hd/bome-4.webp"><img src="hd/bome-4.webp" width="540" height="1132" alt="Nhắc Con trên máy bố mẹ, mục Các máy của con có Điện thoại của Bi, hôm nay 0 phút trên 2 giờ, đang bật, được khoanh đỏ" loading="lazy"></a><figcaption>Đã kết nối: bấm vào máy của con</figcaption></figure></div></li>
+</ol>
+
+<h3 id="lay-ma">Lấy mã mới, hoặc kết nối thêm điện thoại</h3>
+<p>Dùng khi đã tắt mất màn hình có mã, hoặc khi muốn cả bố và mẹ cùng kết nối. Mỗi mã dùng cho một điện thoại, trong 5 phút.</p>
+<p>Trên máy của con: mở Nhắc Con, bấm <b>Bố mẹ</b>, nhập mã PIN, vào thẻ <b>Máy</b>, rồi bấm <b>＋ Kết nối điện thoại</b>. Máy hiện mã QR và mã 6 số mới. Hết hạn thì bấm <b>Lấy mã mới</b>.</p>
+<div class="anh"><figure><a href="hd/sau-1.webp"><img src="hd/sau-1.webp" width="540" height="1132" alt="Màn hình của con: Chào Bi, hôm nay con đã dùng máy 0 phút, còn 2 giờ, nút Bố mẹ được khoanh đỏ" loading="lazy"></a><figcaption>Bấm Bố mẹ, nhập mã PIN</figcaption></figure><figure><a href="hd/sau-2.webp"><img src="hd/sau-2.webp" width="540" height="1132" alt="Thẻ Máy trong phần Bố mẹ: mục Điện thoại của bố mẹ, dòng Kết nối điện thoại được khoanh đỏ" loading="lazy"></a><figcaption>Thẻ Máy: bấm ＋ Kết nối điện thoại</figcaption></figure><figure><a href="hd/sau-3.webp"><img src="hd/sau-3.webp" width="540" height="1132" alt="Bảng Kết nối điện thoại trên máy của con: mã QR, mã 704 371 được khoanh đỏ, mã dùng được trong 5 phút, nút Lấy mã mới" loading="lazy"></a><figcaption>Mã QR và mã 6 số mới</figcaption></figure></div>
+</section>
+<section id="sau-khi-ket-noi"><h2>Sau khi kết nối</h2>
+<p>Trên điện thoại của bố mẹ, bấm vào máy của con để mở bảng điều khiển.</p>
+<ul>
+<li>Thẻ <b>Hôm nay</b>: xem con đã dùng bao lâu, dùng app nào. Các nút <b>Thêm giờ</b>, <b>Khoá máy</b>, <b>Tạm nghỉ</b>, <b>Nhắn con</b>.</li>
+<li>Thẻ <b>Quy tắc</b>: đổi số giờ mỗi ngày, giờ ngủ, chặn hoặc giới hạn từng app.</li>
+<li>Thẻ <b>Máy</b>: đổi tên, đổi mã PIN của bố mẹ, xem các điện thoại đã kết nối.</li>
+</ul>
+<div class="anh"><figure><a href="hd/bome-5.webp"><img src="hd/bome-5.webp" width="540" height="1132" alt="Bảng điều khiển Điện thoại của Bi trên máy bố mẹ, thẻ Hôm nay: đã dùng 0 phút, còn 2 giờ, các nút Thêm giờ, Khoá máy, Tạm nghỉ, Nhắn con, Gửi bài tập" loading="lazy"></a><figcaption>Thẻ Hôm nay</figcaption></figure><figure><a href="hd/bome-6.webp"><img src="hd/bome-6.webp" width="540" height="1132" alt="Thẻ Quy tắc: mỗi ngày được dùng máy bao lâu, từ thứ hai tới chủ nhật, khi hết giờ thì khoá máy hay chỉ nhắc" loading="lazy"></a><figcaption>Thẻ Quy tắc</figcaption></figure></div>
+<h3>Khi bố mẹ ra khỏi nhà</h3>
+<ul>
+<li><b>Điện thoại Android của bố mẹ:</b> sau lần kết nối đầu, bố mẹ xem và chỉnh được cả khi ra ngoài, lúc máy của con đang bật và có mạng.</li>
+<li><b>iPhone, bản đang có trên App Store:</b> xem và chỉnh được khi iPhone ở cùng Wi-Fi với máy của con.</li>
+</ul>
+<h3>Trên máy của con</h3>
+<ul>
+<li>Hết giờ hoặc tới giờ ngủ thì máy khoá lại. Con vẫn gọi điện được và dùng được các app bố mẹ cho phép.</li>
+<li>Con muốn dùng thêm thì bấm <b>Xin bố mẹ thêm giờ</b>. Bố mẹ trả lời trên điện thoại đã kết nối.</li>
+<li>Phần Cài đặt của máy cũng bị khoá, để con không tắt được các quyền. Bố mẹ nhập mã PIN thì vào được.</li>
+</ul>
+</section>
+<section id="iphone-ipad"><h2>Con dùng iPhone hoặc iPad</h2>
+<p>Nhắc Con hiện <b>chưa quản lý được iPhone, iPad của con</b>. Tệp cài cho Android không cài được trên iPhone, iPad. Bản Nhắc Con đang có trên App Store dành cho điện thoại của bố mẹ.</p>
+<p>Trong lúc này, bố mẹ có thể dùng tính năng <b>Thời gian sử dụng</b> có sẵn của Apple trên máy của con: mở <b>Cài đặt</b>, chọn <b>Thời gian sử dụng</b>.</p>
+</section>
+<section id="truc-trac"><h2>Gặp trục trặc?</h2>
+<ul>
+<li><b>Không thấy máy của con trong danh sách.</b> Kiểm tra hai máy đang vào cùng một mạng Wi-Fi và Nhắc Con đang mở trên máy của con. Vẫn không thấy: trên Android bấm <b>Thêm máy bằng địa chỉ</b>, trên iPhone bấm <b>Nhập địa chỉ</b>, rồi nhập địa chỉ ghi trên máy của con, ở dòng “Không thấy máy này trong danh sách thì nhập địa chỉ…”.
+<div class="anh mot"><figure><a href="hd/bome-7.webp"><img src="hd/bome-7.webp" width="540" height="1132" alt="Hộp Thêm máy bằng địa chỉ trên máy bố mẹ: địa chỉ hiện trên máy của con lúc lấy mã kết nối, ví dụ 192.168.1.20, nút Tiếp" loading="lazy"></a><figcaption>Nhập địa chỉ ghi trên máy của con</figcaption></figure></div></li>
+<li><b>Báo “Mã không đúng”.</b> Mã 6 số tự đổi sau 5 phút. Nhìn lại mã đang hiện trên máy của con rồi nhập lại.</li>
+<li><b>Quên mã PIN của bố mẹ.</b> Đặt mã mới từ điện thoại của bố mẹ đã kết nối: mở máy của con trong app, vào thẻ <b>Máy</b>, bấm <b>Đổi mã PIN của bố mẹ</b>.</li>
+<li><b>Nhắc Con hay tự dừng.</b> Trên máy Xiaomi, Oppo, Vivo, vào Cài đặt của máy, tìm mục <b>Tự khởi chạy</b> (Autostart) và bật cho Nhắc Con.</li>
+<li><b>Muốn gỡ Nhắc Con khỏi máy của con.</b> Trên máy của con, bấm <b>Bố mẹ</b>, nhập mã PIN, vào thẻ <b>Máy</b>, kéo xuống cuối và bấm <b>Thôi quản lý máy này</b>. Sau đó gỡ app như bình thường.</li>
+</ul>
+<p>Cần giúp thêm thì xem <a href="ho-tro.html#vi">trang hỗ trợ</a>.</p>
+</section>
+<p class="nho">Hình chụp tháng 12/2026, app Android bản 2.5. Chữ và hình trên máy của bạn có thể hơi khác. Muốn cài cho tivi thì xem <a href="tai-ve.html">trang tải</a>. Chính sách quyền riêng tư: <a href="index.html">Android</a>, <a href="iphone.html#vi">iPhone</a>.</p>
+</main></body></html>
