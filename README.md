@@ -9,7 +9,7 @@ Miễn phí. Trang này có đủ: **file cài đặt**, **video và tài liệu
 | [<img src="hd/bia-video-cai-dat.jpg" width="240" alt="Video hướng dẫn cài Nhắc Con lên tivi: 6 bước tự cài">](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Video-huong-dan-cai-dat-Nhac-Con.mp4) | [<img src="hd/bia-video-su-dung.jpg" width="240" alt="Video hướng dẫn sử dụng Nhắc Con trên điện thoại của bố mẹ: 5 bước">](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Video-huong-dan-su-dung-Nhac-Con.mp4) |
 | [Bấm để xem hoặc tải video](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Video-huong-dan-cai-dat-Nhac-Con.mp4) | [Bấm để xem hoặc tải video](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Video-huong-dan-su-dung-Nhac-Con.mp4) |
 
-Video cài đặt chỉ cách cài lên tivi Android, Google TV bằng USB; tivi LG cài cách khác, xem mục 2. Hai video quay với app tivi bản 2.4 và app Android bản 2.3, màn hình iPhone gần giống bản đang có trên App Store; bản mới hơn có thể khác đôi chỗ, khi đó làm theo chữ ở các mục bên dưới. Giọng đọc trong video được tạo bằng AI.
+Video cài đặt chỉ cách cài lên tivi Android, Google TV bằng USB; tivi LG và tivi Samsung cài cách khác, xem mục 2. Hai video quay với app tivi bản 2.4 và app Android bản 2.3, màn hình iPhone gần giống bản đang có trên App Store; bản mới hơn có thể khác đôi chỗ, khi đó làm theo chữ ở các mục bên dưới. Giọng đọc trong video được tạo bằng AI.
 
 <p>
   <a href="hd/bome-5.webp"><img src="hd/bome-5.webp" width="200" alt="Điện thoại của bố mẹ: hôm nay con đã dùng bao lâu, các nút Thêm giờ, Khoá máy, Tạm nghỉ, Nhắn con"></a>
@@ -32,6 +32,7 @@ Bấm vào tên file để tải. Cột bên phải là hướng dẫn cài cho 
 |---|---|---|
 | **Tivi Android, Google TV** (có CH Play, ví dụ Sony, TCL) | [NhacCon-tivi-2.8.apk](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-tivi-2.8.apk) (202 KB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.docx) |
 | **Tivi LG** từ đời 2018 (webOS 4 trở lên) | [Bộ cài cho Windows](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-LG-Windows.zip) (4,3 MB) · [Bộ cài cho Mac](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-LG-Mac.zip) (8,3 MB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-LG.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-LG.docx) |
+| **Tivi Samsung** từ đời 2021, bản 1.0.0 | [Bộ cài cho Windows](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-Samsung-Windows.zip) (39 MB) · [Bộ cài cho Mac](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-Samsung-Mac.zip) (92 MB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-Samsung.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-Samsung.docx) |
 | **Điện thoại, máy tính bảng Android** (Android 8 trở lên), của con hoặc của bố mẹ | [NhacCon-dien-thoai-2.6.apk](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-dien-thoai-2.6.apk) (538 KB) | [Hướng dẫn có hình, xem ngay](https://dienmoc86.github.io/nhac-con/huong-dan.html) · [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-dien-thoai.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-dien-thoai.docx) |
 | **Máy tính Windows của con** (Windows 10, 11), bản thử 1.0 | [Cai-Nhac-Con-May-Tinh.exe](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Cai-Nhac-Con-May-Tinh.exe) (9,5 MB) · [máy chip ARM](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Cai-Nhac-Con-May-Tinh-arm64.exe) (8,7 MB) | [Mục 2 bên dưới](#máy-tính-windows-của-con) |
 | **iPhone của bố mẹ** (iOS 17 trở lên) | [Tải trên App Store](https://apps.apple.com/app/id6849786831) | [Kết nối iPhone với máy của con](https://dienmoc86.github.io/nhac-con/huong-dan.html#ket-noi-iphone) |
@@ -60,6 +61,15 @@ Cần máy tính Windows 10, Windows 11, hoặc máy Mac có macOS 13 trở lên
 - Mới thử trên hai tivi LG, đời 2018 và đời 2022. Tivi đời khác có thể chưa chạy được. Tivi đời 2016, 2017 (webOS 3): bộ cài có bản cho đời này nhưng chưa thử trên tivi thật.
 - Bộ cài cho Windows và cho Mac đều là bản 1.1.2. Đã cài bản trước thì chạy bộ cài mới là xong, mã PIN và điện thoại đã kết nối được giữ nguyên.
 - Mới ở bản 1.1.2: khi tivi chưa cho Nhắc Con điều khiển, màn hình Nhắc Con trên tivi nói rõ và có nút để cho phép lại. Bản 1.1.2 mới chạy trên một tivi LG đời 2022.
+
+### Tivi Samsung
+
+Cần máy tính Windows 10, Windows 11, hoặc máy Mac có macOS 13.5 trở lên, cùng mạng trong nhà với tivi. Tải bộ cài cho máy tính của bạn rồi làm theo hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-Samsung.pdf).
+
+- Đây là bản 1.0.0, bản đầu tiên cho tivi Samsung. Mới chạy thử trên một tivi Samsung đời 2025. Tivi đời khác có thể chưa chạy được.
+- Bộ cài cho Mac chưa được thử trên máy Mac thật. Có máy Windows thì nên dùng bộ cài cho Windows.
+- Bạn cần một tài khoản Samsung miễn phí và phải bật **Developer mode** trên tivi. Hướng dẫn có chỉ từng bước.
+- Bộ cài xin Samsung một chứng chỉ riêng cho tivi của bạn. Chứng chỉ có hạn một năm và nằm trong máy tính đã cài. Lần sau cài bản mới, hãy dùng lại đúng máy tính đó để giữ mã PIN và các cài đặt.
 
 ### Điện thoại, máy tính bảng Android
 
@@ -109,6 +119,8 @@ Lúc kết nối lần đầu, điện thoại của bố mẹ và máy của co
 
 **Với tivi LG:** tivi hiện mã QR và mã 6 số để kết nối điện thoại; mã PIN của bố mẹ dài 6 số. Lần đầu tivi hỏi có cho điều khiển không: chọn đồng ý bằng điều khiển của tivi.
 
+**Với tivi Samsung:** tivi hiện mã QR và mã 6 số để kết nối điện thoại; mã PIN của bố mẹ dài 6 số. Trên điện thoại chọn **Tivi Samsung** rồi nhập 6 số. Phần này còn mới, chưa được thử với điện thoại thật. Từng bước có trong hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-Samsung.pdf).
+
 **Với tivi Android, Google TV (bản 2.8):** tivi hiện mã QR và mã 6 số để kết nối điện thoại; mã PIN của bố mẹ dài 6 số. Các bước khác làm theo phần kết nối trong hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf).
 
 **Với máy tính Windows:** trên máy tính bấm **Bố mẹ**, nhập mã PIN, vào mục **Máy**, chọn **Kết nối điện thoại**. Trên điện thoại mở Nhắc Con rồi quét mã QR, hoặc chọn máy và nhập mã 6 số.
@@ -156,6 +168,6 @@ Mở Nhắc Con, bấm vào máy của con để mở bảng điều khiển.
 
 - [Trang hỗ trợ](https://dienmoc86.github.io/nhac-con/ho-tro.html): cách liên hệ và các lỗi hay gặp trên iPhone.
 - Chính sách quyền riêng tư: [Android](https://dienmoc86.github.io/nhac-con/), [iPhone](https://dienmoc86.github.io/nhac-con/iphone.html).
-- Bộ cài tivi LG và Nhắc Con cho máy tính có dùng phần mềm nguồn mở, xem [giấy phép](giay-phep-go.txt).
+- Bộ cài tivi LG và Nhắc Con cho máy tính có dùng phần mềm nguồn mở, xem [giấy phép](giay-phep-go.txt). Bộ cài tivi Samsung có kèm Node.js, giấy phép nằm trong file zip.
 
 Hình chụp tháng 12/2026, app Android bản 2.5. Chữ và hình trên máy của bạn có thể hơi khác.
