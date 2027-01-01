@@ -58,7 +58,7 @@ Cần máy tính Windows 10, Windows 11, hoặc máy Mac có macOS 13 trở lên
 - Mỗi tháng một lần phải bấm **EXTEND** trên tivi, nếu quên thì tivi tự gỡ app.
 - Bộ cài tự nhận ra đời tivi và chọn bản Nhắc Con hợp với tivi đó.
 - Mới thử trên hai tivi LG, đời 2018 và đời 2022. Tivi đời khác có thể chưa chạy được. Tivi đời 2016, 2017 (webOS 3): bộ cài có bản cho đời này nhưng chưa thử trên tivi thật.
-- Bộ cài cho Mac là bản 1.1.2, bộ cài cho Windows đang là bản 1.1.1. Đã cài bản trước thì chạy bộ cài mới là xong, mã PIN và điện thoại đã kết nối được giữ nguyên.
+- Bộ cài cho Windows và cho Mac đều là bản 1.1.2. Đã cài bản trước thì chạy bộ cài mới là xong, mã PIN và điện thoại đã kết nối được giữ nguyên.
 - Mới ở bản 1.1.2: khi tivi chưa cho Nhắc Con điều khiển, màn hình Nhắc Con trên tivi nói rõ và có nút để cho phép lại. Bản 1.1.2 mới chạy trên một tivi LG đời 2022.
 
 ### Điện thoại, máy tính bảng Android
