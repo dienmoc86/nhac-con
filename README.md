@@ -57,7 +57,8 @@ Cần máy tính Windows 10, Windows 11, hoặc máy Mac có macOS 13 trở lên
 - Mỗi tháng một lần phải bấm **EXTEND** trên tivi, nếu quên thì tivi tự gỡ app.
 - Bộ cài tự nhận ra đời tivi và chọn bản Nhắc Con hợp với tivi đó.
 - Mới thử trên hai tivi LG, đời 2018 và đời 2022. Tivi đời khác có thể chưa chạy được. Tivi đời 2016, 2017 (webOS 3): bộ cài có bản cho đời này nhưng chưa thử trên tivi thật.
-- Bộ cài đang là bản 1.1.1. Đã cài bản trước thì chạy bộ cài mới là xong, mã PIN và điện thoại đã kết nối được giữ nguyên.
+- Bộ cài cho Mac là bản 1.1.2, bộ cài cho Windows đang là bản 1.1.1. Đã cài bản trước thì chạy bộ cài mới là xong, mã PIN và điện thoại đã kết nối được giữ nguyên.
+- Mới ở bản 1.1.2: khi tivi chưa cho Nhắc Con điều khiển, màn hình Nhắc Con trên tivi nói rõ và có nút để cho phép lại. Bản 1.1.2 mới chạy trên một tivi LG đời 2022.
 
 ### Điện thoại, máy tính bảng Android
 
@@ -103,7 +104,7 @@ Lúc kết nối lần đầu, điện thoại của bố mẹ và máy của co
 - **Mã PIN của bố mẹ** (6 số) dùng để mở phần **Bố mẹ** trên máy của con. Đừng cho con biết.
 - Muốn cả bố và mẹ cùng kết nối, hoặc lỡ tắt mất màn hình có mã: trên máy của con bấm **Bố mẹ**, nhập mã PIN, vào thẻ **Máy**, bấm **＋ Kết nối điện thoại**.
 
-**Với tivi LG (bản 1.1.1):** tivi hiện mã QR và mã 6 số để kết nối điện thoại; mã PIN của bố mẹ dài 6 số. Lần đầu tivi hỏi có cho điều khiển không: chọn đồng ý bằng điều khiển của tivi.
+**Với tivi LG:** tivi hiện mã QR và mã 6 số để kết nối điện thoại; mã PIN của bố mẹ dài 6 số. Lần đầu tivi hỏi có cho điều khiển không: chọn đồng ý bằng điều khiển của tivi.
 
 **Với tivi Android, Google TV:** làm theo phần kết nối trong hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf).
 
