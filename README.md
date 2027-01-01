@@ -50,6 +50,7 @@ Windows, máy Mac và Android đều cảnh báo với app tải ngoài kho chí
 - **Có USB và máy tính:** chép file `NhacCon-tivi-2.8.apk` vào USB, cắm vào tivi rồi cài. Từng bước có trong hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf).
 - **Không có USB hay máy tính:** trên tivi, mở CH Play, tìm và cài app **Downloader** (của AFTVnews, miễn phí). Mở Downloader, nhập địa chỉ `dienmoc86.github.io/nhac-con/tv.apk` rồi bấm **Go**. Tải xong bấm **Install**. Nếu tivi chặn, bấm vào **Cài đặt** theo lời nhắc, cho phép Downloader cài app, rồi quay lại bấm **Install**. Các bước sau đó làm như trong hướng dẫn. Cách này mới thêm, chưa được thử kỹ; không được thì dùng USB.
 - File đang là bản 2.8. Tivi đang có bản cũ thì cài file mới đè lên, không cần gỡ. Hướng dẫn được viết với bản 2.4 nên vài màn hình có thể khác.
+- Tivi cài file ở trang này trước ngày 1/1/2027 đang là bản 2.4, chưa điều khiển được khi bố mẹ ra ngoài; muốn dùng phần đó thì cài bản 2.8 đè lên.
 
 ### Tivi LG
 
@@ -150,8 +151,8 @@ Mở Nhắc Con, bấm vào máy của con để mở bảng điều khiển.
 
 ### Khi bố mẹ ra khỏi nhà
 
-- **Điện thoại Android của bố mẹ:** sau lần kết nối đầu, bố mẹ xem và chỉnh được điện thoại, máy tính bảng của con cả khi ra ngoài, lúc máy của con đang bật và có mạng. Tivi Android, Google TV từ bản 2.8 cũng vậy; phần này còn mới, chưa được thử kỹ.
-- **iPhone, bản đang có trên App Store:** xem và chỉnh được khi iPhone ở cùng Wi-Fi với máy của con.
+- **Điện thoại Android của bố mẹ:** sau lần kết nối đầu, bố mẹ xem và chỉnh được điện thoại, máy tính bảng của con cả khi ra ngoài, lúc máy của con đang bật và có mạng. Máy của con cần bản 2.5 trở lên. Tivi Android, Google TV từ bản 2.8 cũng vậy; phần này còn mới, chưa được thử kỹ.
+- **iPhone, bản 2.2 đang có trên App Store:** xem và chỉnh được khi iPhone ở cùng Wi-Fi với tivi hoặc máy của con. Khi bố mẹ ra ngoài, bản này chưa dùng được. Bản mới cho iPhone, có thêm phần điều khiển khi bố mẹ ra ngoài và quét mã QR, đã gửi Apple duyệt ngày 2/1/2027; Apple duyệt xong thì bản đó mới có trên App Store.
 
 ## 5. Gặp trục trặc
 
@@ -161,7 +162,7 @@ Mở Nhắc Con, bấm vào máy của con để mở bảng điều khiển.
 - **Nhắc Con hay tự dừng.** Trên máy Xiaomi, Oppo, Vivo, vào Cài đặt của máy, tìm mục **Tự khởi chạy** (Autostart) và bật cho Nhắc Con.
 - **Máy báo "Cài đặt bị hạn chế"** (Android 13 trở lên): bấm vào dòng chữ vàng ở cuối màn hình Nhắc Con và làm theo hướng dẫn ở đó.
 - **Tivi LG tự mất app.** Mỗi tháng phải bấm **EXTEND** trên tivi một lần; quên thì tivi tự gỡ app, khi đó cài lại theo hướng dẫn.
-- **Con dùng iPhone hoặc iPad.** Nhắc Con hiện chưa quản lý được iPhone, iPad của con. Bản trên App Store dành cho điện thoại của bố mẹ. Trong lúc này, bố mẹ có thể dùng tính năng **Thời gian sử dụng** có sẵn của Apple trên máy của con.
+- **Con dùng iPhone hoặc iPad.** Nhắc Con hiện chưa quản lý được iPhone, iPad của con, nên điện thoại của bố mẹ (iPhone hay Android) cũng chưa xem được máy đó. Bản trên App Store dành cho điện thoại của bố mẹ. Trong lúc này, bố mẹ có thể dùng tính năng **Thời gian sử dụng** có sẵn của Apple trên máy của con.
 - **Muốn gỡ Nhắc Con khỏi máy của con.** Trên máy của con, bấm **Bố mẹ**, nhập mã PIN, vào thẻ **Máy**, kéo xuống cuối và bấm **Thôi quản lý máy này**. Sau đó gỡ app như bình thường.
 
 ## 6. Hỗ trợ và chính sách
