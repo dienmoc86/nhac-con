@@ -30,7 +30,7 @@ Bấm vào tên file để tải. Cột bên phải là hướng dẫn cài cho 
 
 | Máy cần cài | File cài đặt | Hướng dẫn cài |
 |---|---|---|
-| **Tivi Android, Google TV** (có CH Play, ví dụ Sony, TCL) | [NhacCon-tivi-2.4.apk](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-tivi-2.4.apk) (107 KB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.docx) |
+| **Tivi Android, Google TV** (có CH Play, ví dụ Sony, TCL) | [NhacCon-tivi-2.8.apk](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-tivi-2.8.apk) (202 KB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.docx) |
 | **Tivi LG** từ đời 2018 (webOS 4 trở lên) | [Bộ cài cho Windows](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-LG-Windows.zip) (4,3 MB) · [Bộ cài cho Mac](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-LG-Mac.zip) (8,3 MB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-LG.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-LG.docx) |
 | **Điện thoại, máy tính bảng Android** (Android 8 trở lên), của con hoặc của bố mẹ | [NhacCon-dien-thoai-2.5.apk](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-dien-thoai-2.5.apk) (534 KB) | [Hướng dẫn có hình, xem ngay](https://dienmoc86.github.io/nhac-con/huong-dan.html) · [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-dien-thoai.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-dien-thoai.docx) |
 | **Máy tính Windows của con** (Windows 10, 11), bản thử 1.0 | [Cai-Nhac-Con-May-Tinh.exe](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Cai-Nhac-Con-May-Tinh.exe) (9,5 MB) · [máy chip ARM](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Cai-Nhac-Con-May-Tinh-arm64.exe) (8,7 MB) | [Mục 2 bên dưới](#máy-tính-windows-của-con) |
@@ -46,8 +46,9 @@ Windows, máy Mac và Android đều cảnh báo với app tải ngoài kho chí
 
 ### Tivi Android, Google TV
 
-- **Có USB và máy tính:** chép file `NhacCon-tivi-2.4.apk` vào USB, cắm vào tivi rồi cài. Từng bước có trong hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf).
+- **Có USB và máy tính:** chép file `NhacCon-tivi-2.8.apk` vào USB, cắm vào tivi rồi cài. Từng bước có trong hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf).
 - **Không có USB hay máy tính:** trên tivi, mở CH Play, tìm và cài app **Downloader** (của AFTVnews, miễn phí). Mở Downloader, nhập địa chỉ `dienmoc86.github.io/nhac-con/tv.apk` rồi bấm **Go**. Tải xong bấm **Install**. Nếu tivi chặn, bấm vào **Cài đặt** theo lời nhắc, cho phép Downloader cài app, rồi quay lại bấm **Install**. Các bước sau đó làm như trong hướng dẫn. Cách này mới thêm, chưa được thử kỹ; không được thì dùng USB.
+- File đang là bản 2.8. Tivi đang có bản cũ thì cài file mới đè lên, không cần gỡ. Hướng dẫn được viết với bản 2.4 nên vài màn hình có thể khác.
 
 ### Tivi LG
 
@@ -106,7 +107,7 @@ Lúc kết nối lần đầu, điện thoại của bố mẹ và máy của co
 
 **Với tivi LG:** tivi hiện mã QR và mã 6 số để kết nối điện thoại; mã PIN của bố mẹ dài 6 số. Lần đầu tivi hỏi có cho điều khiển không: chọn đồng ý bằng điều khiển của tivi.
 
-**Với tivi Android, Google TV:** làm theo phần kết nối trong hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf).
+**Với tivi Android, Google TV (bản 2.8):** tivi hiện mã QR và mã 6 số để kết nối điện thoại; mã PIN của bố mẹ dài 6 số. Các bước khác làm theo phần kết nối trong hướng dẫn [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf).
 
 **Với máy tính Windows:** trên máy tính bấm **Bố mẹ**, nhập mã PIN, vào mục **Máy**, chọn **Kết nối điện thoại**. Trên điện thoại mở Nhắc Con rồi quét mã QR, hoặc chọn máy và nhập mã 6 số.
 
@@ -135,7 +136,7 @@ Mở Nhắc Con, bấm vào máy của con để mở bảng điều khiển.
 
 ### Khi bố mẹ ra khỏi nhà
 
-- **Điện thoại Android của bố mẹ:** sau lần kết nối đầu, bố mẹ xem và chỉnh được điện thoại, máy tính bảng của con cả khi ra ngoài, lúc máy của con đang bật và có mạng.
+- **Điện thoại Android của bố mẹ:** sau lần kết nối đầu, bố mẹ xem và chỉnh được điện thoại, máy tính bảng của con cả khi ra ngoài, lúc máy của con đang bật và có mạng. Tivi Android, Google TV từ bản 2.8 cũng vậy; phần này còn mới, chưa được thử kỹ.
 - **iPhone, bản đang có trên App Store:** xem và chỉnh được khi iPhone ở cùng Wi-Fi với máy của con.
 
 ## 5. Gặp trục trặc
