@@ -39,7 +39,7 @@ Bấm vào tên file để tải. Cột bên phải là hướng dẫn cài cho 
 
 Tất cả file nằm ở [trang phát hành](https://github.com/dienmoc86/nhac-con/releases/tag/bo-cai). Cũng có thể tải ở [trang tải về](https://dienmoc86.github.io/nhac-con/tai-ve.html), dễ bấm hơn khi mở bằng điện thoại hoặc tivi; trang đó có cả mã kiểm tra file (SHA-256).
 
-Chưa dùng được: tivi Xiaomi nội địa Trung Quốc; iPhone, iPad của con (xem [mục 5](#5-gặp-trục-trặc)).
+Chưa dùng được: tivi Xiaomi nội địa Trung Quốc; phần quản lý iPhone, iPad của con (app cài được, nhưng bản hiện nay chỉ làm điện thoại của bố mẹ, xem [iPhone, iPad của con](#iphone-ipad-của-con)).
 
 ## 2. Cài đặt
 
@@ -102,6 +102,17 @@ Nên cho con dùng một tài khoản Windows thường. Con dùng tài khoản 
 ### iPhone của bố mẹ
 
 Bấm [Tải trên App Store](https://apps.apple.com/app/id6849786831) bằng iPhone. App miễn phí, cần iOS 17 trở lên. App mới lên nên tìm tên "Nhắc Con" trong App Store có thể chưa ra. App chưa có trên App Store ở châu Âu và Trung Quốc.
+
+### iPhone, iPad của con
+
+**iPhone và iPad cài được Nhắc Con từ App Store**, nhưng bản 2.2 đang có ở đó chỉ dùng làm **điện thoại của bố mẹ**, để xem và chỉnh giờ trên tivi, trên máy Android của con.
+
+**Cái chưa có là phần quản lý chính chiếc iPhone, iPad của con.** Cài bản 2.2 lên máy của con thì máy đó chưa được đếm giờ và chưa khoá khi hết giờ.
+
+- **Bao giờ có?** Bản mới có phần này đã gửi Apple duyệt ngày 2/1/2027. Apple duyệt xong và app được phát hành thì mới tải được, hiện chưa biết ngày.
+- **Bản mới đó làm được gì?** Bố mẹ đặt giờ ngay trên iPhone, iPad của con. Phần xem và chỉnh máy đó từ điện thoại của bố mẹ dự kiến có ở bản sau nữa. Cả hai phần còn mới, chưa được thử trên iPhone, iPad thật.
+- **Sao không có file để tải như Android?** iPhone, iPad không cài app bằng file tải về như máy Android, nên phải chờ App Store.
+- **Trong lúc chờ**, bố mẹ dùng tính năng có sẵn của Apple trên máy của con: mở **Cài đặt**, chọn **Thời gian sử dụng**.
 
 ## 3. Kết nối điện thoại của bố mẹ
 
@@ -167,7 +178,7 @@ Bản cũ chỉ dùng được khi điện thoại của bố mẹ ở cùng Wi-
 - **Nhắc Con hay tự dừng.** Trên máy Xiaomi, Oppo, Vivo, vào Cài đặt của máy, tìm mục **Tự khởi chạy** (Autostart) và bật cho Nhắc Con.
 - **Máy báo "Cài đặt bị hạn chế"** (Android 13 trở lên): bấm vào dòng chữ vàng ở cuối màn hình Nhắc Con và làm theo hướng dẫn ở đó.
 - **Tivi LG tự mất app.** Mỗi tháng phải bấm **EXTEND** trên tivi một lần; quên thì tivi tự gỡ app, khi đó cài lại theo hướng dẫn.
-- **Con dùng iPhone hoặc iPad.** Nhắc Con hiện chưa quản lý được iPhone, iPad của con, nên điện thoại của bố mẹ (iPhone hay Android) cũng chưa xem được máy đó. Bản trên App Store dành cho điện thoại của bố mẹ. Trong lúc này, bố mẹ có thể dùng tính năng **Thời gian sử dụng** có sẵn của Apple trên máy của con.
+- **Cài lên iPhone, iPad của con mà máy không đếm giờ, không khoá.** Bản 2.2 trên App Store chỉ làm điện thoại của bố mẹ, chưa quản lý được máy của con. Xem [iPhone, iPad của con](#iphone-ipad-của-con).
 - **Muốn gỡ Nhắc Con khỏi máy của con.** Trên máy của con, bấm **Bố mẹ**, nhập mã PIN, vào thẻ **Máy**, kéo xuống cuối và bấm **Thôi quản lý máy này**. Sau đó gỡ app như bình thường.
 
 ## 6. Hỗ trợ và chính sách
