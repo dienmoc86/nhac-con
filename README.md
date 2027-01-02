@@ -153,12 +153,15 @@ Mở Nhắc Con, bấm vào máy của con để mở bảng điều khiển.
 
 ### Khi bố mẹ ra khỏi nhà
 
+Bản cũ chỉ dùng được khi điện thoại của bố mẹ ở cùng Wi-Fi với tivi hoặc máy của con. Bản mới dùng được cả qua 4G, nhờ một trạm chuyển tin trên mạng; lệnh và số liệu được mã hoá, trạm không đọc được. Xem [vì sao cần trạm, máy nào đã dùng được và cách bắt đầu](https://dienmoc86.github.io/nhac-con/ra-ngoai.html).
+
 - **Điện thoại Android của bố mẹ:** sau lần kết nối đầu, bố mẹ xem và chỉnh được điện thoại, máy tính bảng của con cả khi ra ngoài, lúc máy của con đang bật và có mạng. Máy của con cần bản 2.5 trở lên. Tivi Android, Google TV từ bản 2.8 cũng vậy; phần này còn mới, chưa được thử kỹ.
 - **iPhone, bản 2.2 đang có trên App Store:** xem và chỉnh được khi iPhone ở cùng Wi-Fi với tivi hoặc máy của con. Khi bố mẹ ra ngoài, bản này chưa dùng được. Bản mới cho iPhone, có thêm phần điều khiển khi bố mẹ ra ngoài và quét mã QR, đã gửi Apple duyệt ngày 2/1/2027; Apple duyệt xong thì bản đó mới có trên App Store.
 
 ## 5. Gặp trục trặc
 
 - **Không thấy máy của con (hoặc tivi) trong danh sách.** Kiểm tra hai máy đang vào cùng một mạng Wi-Fi và Nhắc Con đang mở trên máy của con. Trên iPhone: mở **Cài đặt**, **Quyền riêng tư và bảo mật**, **Mạng cục bộ**, rồi bật Nhắc Con. Vẫn không thấy: trên Android bấm **Thêm máy bằng địa chỉ**, trên iPhone bấm **Nhập địa chỉ**, rồi nhập địa chỉ ghi trên máy của con.
+- **Ra ngoài dùng 4G thì không điều khiển được.** Cả điện thoại của bố mẹ và máy ở nhà đều phải là bản có phần này, và phải mở app một lần khi còn ở cùng Wi-Fi sau khi cập nhật. Xem [trang giải thích](https://dienmoc86.github.io/nhac-con/ra-ngoai.html).
 - **Báo "Mã không đúng".** Mã 6 số tự đổi sau 5 phút. Nhìn lại mã đang hiện rồi nhập lại.
 - **Quên mã PIN của bố mẹ.** Đặt mã mới từ điện thoại của bố mẹ đã kết nối: mở máy của con trong app, vào thẻ **Máy**, bấm **Đổi mã PIN của bố mẹ**.
 - **Nhắc Con hay tự dừng.** Trên máy Xiaomi, Oppo, Vivo, vào Cài đặt của máy, tìm mục **Tự khởi chạy** (Autostart) và bật cho Nhắc Con.

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Điều khiển Nhắc Con khi bố mẹ ra ngoài</title>
+<meta name="description" content="Vì sao bản Nhắc Con cũ không dùng được qua 4G, trạm chuyển tin là gì, và cách dùng khi bố mẹ không ở nhà.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#1b2433;font:17px/1.6 -apple-system,Roboto,"Segoe UI",Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 20px 56px}
+h1{font-size:28px;line-height:1.25;margin:0 0 6px}h2{font-size:20px;line-height:1.3;margin:0 0 6px}p{margin:0 0 10px}a{color:#0c7d69}
+section{background:#fff;border:1px solid #d5dde5;border-radius:14px;padding:20px 22px;margin:16px 0}
+ul,ol{margin:12px 0 0;padding-left:22px}li{margin:5px 0}.nho{color:#4b5870;font-size:15px}a:focus-visible{outline:3px solid #7cc7b8;outline-offset:2px}
+.duong{display:flex;align-items:center;gap:8px;margin:14px 0;text-align:center;line-height:1.35;font-size:15px}
+.duong b,.duong span{flex:1 1 0;border:1px solid #b9c4cf;border-radius:10px;padding:12px 8px;font-weight:600}.duong b{background:#0c7d69;border-color:#0c7d69;color:#fff}.duong i{font-style:normal;color:#4b5870;font-size:20px}
+table{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:16px;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:9px 10px 9px 0;border-top:1px solid #d5dde5}th{font-size:15px;color:#4b5870;border-top:0}td:first-child{width:44%}
+</style>
+</head>
+<body><main>
+<h1>Điều khiển Nhắc Con khi bố mẹ ra ngoài</h1>
+<p>Bản cũ của Nhắc Con chỉ dùng được khi điện thoại của bố mẹ ở cùng Wi-Fi với tivi hoặc máy của con. Bản mới dùng được cả khi bố mẹ ra ngoài bằng 4G, 5G hay Wi-Fi khác, với điều kiện <b>cả hai máy</b> đều là bản có phần này. Xem <a href="#may-nao">máy nào đã dùng được</a>.</p>
+<p>Phần này còn mới, chưa được thử kỹ. Bạn nên <a href="#cach-dung">thử trước một lần</a> khi còn ở nhà.</p>
+
+<section id="vi-sao"><h2>Vì sao bản cũ không dùng được qua 4G?</h2>
+<p>Ở bản cũ, điện thoại của bố mẹ gọi thẳng tới tivi hoặc máy của con qua Wi-Fi trong nhà. Khi bố mẹ ra ngoài, điện thoại chuyển sang 4G và không gọi thẳng được nữa, vì cục Wi-Fi ở nhà chặn các kết nối lạ từ bên ngoài vào.</p>
+<p>Đây là giới hạn của bản cũ, không phải do bạn cài sai hay do sóng 4G yếu.</p></section>
+
+<section id="tram"><h2>Bản mới làm khác thế nào?</h2>
+<p>Điện thoại và máy ở nhà không gọi thẳng cho nhau được, nhưng cả hai đều ra được Internet. Vì vậy Nhắc Con đặt một <b>trạm chuyển tin</b> trên mạng để hai bên cùng nối tới.</p>
+<div class="duong" role="img" aria-label="Điện thoại của bố mẹ nối tới trạm chuyển tin, trạm nối tới tivi và máy của con"><span>Điện thoại của bố mẹ</span><i>⇄</i><b>Trạm chuyển tin</b><i>⇄</i><span>Tivi, máy của con</span></div>
+<p>Trạm chuyển lệnh của bố mẹ về nhà, ví dụ thêm giờ hay khoá máy, và chuyển số liệu từ nhà ra cho bố mẹ xem. Khi ở cùng Wi-Fi, điện thoại vẫn gọi thẳng trước, không gọi được ngay mới đi qua trạm.</p>
+<p>Nếu không có trạm, mỗi gia đình phải tự chỉnh cục Wi-Fi để mở đường vào nhà. Cách đó khó làm và kém an toàn hơn.</p></section>
+
+<section id="rieng-tu"><h2>Trạm có đọc được chuyện của nhà mình không?</h2>
+<p>Không. Lệnh và số liệu được mã hoá ngay trên điện thoại của bố mẹ và trên máy ở nhà. Người làm app và Cloudflare, nơi đặt trạm, đều không đọc được nội dung.</p>
+<ul><li>Với tivi, máy Android và máy tính của con, trạm chỉ chuyển tin rồi thôi, không lưu lại.</li>
+<li>Để chuyển tin, trạm thấy địa chỉ mạng (IP) của hai bên, giờ gửi và độ dài gói tin.</li>
+<li>Không muốn dùng thì bạn tắt được. Trên tivi Android: mở <b>Cài đặt</b> của Nhắc Con. Với điện thoại, máy tính bảng Android của con: mở phần <b>Bố mẹ</b>, thẻ <b>Máy</b>. Dòng cần tắt là <b>Bố mẹ điều khiển khi ra ngoài</b>.</li>
+<li>Xem đầy đủ trong chính sách quyền riêng tư: <a href="index.html">Android</a>, <a href="iphone.html#vi">iPhone</a>.</li></ul></section>
+
+<section id="may-nao"><h2>Máy nào đã dùng được khi bố mẹ ra ngoài?</h2>
+<p>Cần đủ cả hai: điện thoại của bố mẹ và máy ở nhà.</p>
+<table><thead><tr><th>Điện thoại của bố mẹ</th><th>Dùng được khi ra ngoài?</th></tr></thead><tbody>
+<tr><td>Android</td><td><b>Được</b>, từ bản 2.3. Trang tải đang có bản 2.7.</td></tr>
+<tr><td>iPhone</td><td><b>Chưa.</b> Bản 2.2 đang có trên App Store chỉ dùng được khi cùng Wi-Fi. Bản mới có phần này đã gửi Apple duyệt ngày 2/1/2027.</td></tr></tbody></table>
+<table><thead><tr><th>Máy ở nhà</th><th>Dùng được khi bố mẹ ra ngoài?</th></tr></thead><tbody>
+<tr><td>Tivi Android, Google TV</td><td><b>Được</b>, với bản 2.8. Tivi cài file ở trang tải trước ngày 1/1/2027 là bản 2.4, phải cài bản 2.8 đè lên.</td></tr>
+<tr><td>Tivi LG</td><td><b>Được</b>, từ bản 1.1.0. Trang tải đang có bản 1.1.2.</td></tr>
+<tr><td>Tivi Samsung</td><td>Bản 1.0.0 có phần này nhưng chưa được thử với điện thoại thật.</td></tr>
+<tr><td>Điện thoại, máy tính bảng Android của con</td><td><b>Được</b>, từ bản 2.5. Trang tải đang có bản 2.7.</td></tr>
+<tr><td>Máy tính Windows của con</td><td>Bản thử 1.0 có phần này nhưng chưa được thử với điện thoại thật.</td></tr>
+<tr><td>iPhone, iPad của con</td><td><b>Chưa.</b> Nhắc Con hiện chưa quản lý được iPhone, iPad của con.</td></tr></tbody></table></section>
+
+<section id="cach-dung"><h2>Cách bắt đầu dùng</h2>
+<ol><li>Cập nhật Nhắc Con trên điện thoại của bố mẹ và trên tivi hoặc máy của con, lấy ở <a href="tai-ve.html">trang tải</a>.</li>
+<li><b>Khi còn ở nhà</b>, cho điện thoại vào cùng Wi-Fi với máy đó, mở Nhắc Con và đợi số liệu hôm nay hiện ra. Nhờ lần này, điện thoại biết đường gọi về nhà khi ra ngoài. Mỗi máy chỉ cần làm một lần. Nếu chưa kết nối hai máy thì làm theo <a href="huong-dan.html">hướng dẫn có hình</a> trước.</li>
+<li>Thử luôn: tắt Wi-Fi trên điện thoại để dùng 4G, rồi mở lại Nhắc Con. Thấy số liệu hôm nay là được.</li></ol></section>
+
+<section id="truc-trac"><h2>Ra ngoài mà không gọi được về nhà?</h2>
+<ul><li><b>Máy ở nhà phải đang bật và có mạng.</b> Tivi tắt hẳn, máy của con tắt màn hình lâu hoặc tắt nguồn, hay nhà mất mạng thì chưa gọi được. Thử lại khi con đang dùng máy.</li>
+<li><b>Một trong hai máy còn là bản cũ.</b> Xem lại bảng ở trên rồi cập nhật.</li>
+<li><b>Chưa mở app ở nhà sau khi cập nhật.</b> Làm lại bước 2 khi về nhà.</li>
+<li><b>Dòng “Bố mẹ điều khiển khi ra ngoài” đang tắt.</b> Bật lại trên tivi hoặc trên máy của con.</li>
+<li>Trạm chuyển tin cũng có thể có lúc ngừng. Khi đó, ở nhà cùng Wi-Fi bạn vẫn xem và chỉnh được như thường.</li></ul></section>
+<p class="nho">Cập nhật ngày 2/1/2027. Xem thêm: <a href="tai-ve.html">trang tải</a>, <a href="huong-dan.html">hướng dẫn có hình</a>, <a href="ho-tro.html#vi">trang hỗ trợ</a>.</p>
+</main></body></html>
