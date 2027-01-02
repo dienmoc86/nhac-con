@@ -33,7 +33,7 @@ Bấm vào tên file để tải. Cột bên phải là hướng dẫn cài cho 
 | **Tivi Android, Google TV** (có CH Play, ví dụ Sony, TCL) | [NhacCon-tivi-2.8.apk](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-tivi-2.8.apk) (202 KB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai.docx) |
 | **Tivi LG** từ đời 2018 (webOS 4 trở lên) | [Bộ cài cho Windows](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-LG-Windows.zip) (4,3 MB) · [Bộ cài cho Mac](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-LG-Mac.zip) (8,3 MB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-LG.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-LG.docx) |
 | **Tivi Samsung** từ đời 2021, bản 1.0.0 | [Bộ cài cho Windows](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-Samsung-Windows.zip) (39 MB) · [Bộ cài cho Mac](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-Samsung-Mac.zip) (92 MB) | [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-Samsung.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-tivi-Samsung.docx) |
-| **Điện thoại, máy tính bảng Android** (Android 8 trở lên), của con hoặc của bố mẹ | [NhacCon-dien-thoai-2.6.apk](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-dien-thoai-2.6.apk) (538 KB) | [Hướng dẫn có hình, xem ngay](https://dienmoc86.github.io/nhac-con/huong-dan.html) · [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-dien-thoai.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-dien-thoai.docx) |
+| **Điện thoại, máy tính bảng Android** (Android 8 trở lên), của con hoặc của bố mẹ | [NhacCon-dien-thoai-2.7.apk](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/NhacCon-dien-thoai-2.7.apk) (559 KB) | [Hướng dẫn có hình, xem ngay](https://dienmoc86.github.io/nhac-con/huong-dan.html) · [PDF](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-dien-thoai.pdf) · [Word](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Huong-dan-cai-dien-thoai.docx) |
 | **Máy tính Windows của con** (Windows 10, 11), bản thử 1.0 | [Cai-Nhac-Con-May-Tinh.exe](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Cai-Nhac-Con-May-Tinh.exe) (9,5 MB) · [máy chip ARM](https://github.com/dienmoc86/nhac-con/releases/download/bo-cai/Cai-Nhac-Con-May-Tinh-arm64.exe) (8,7 MB) | [Mục 2 bên dưới](#máy-tính-windows-của-con) |
 | **iPhone của bố mẹ** (iOS 17 trở lên) | [Tải trên App Store](https://apps.apple.com/app/id6849786831) | [Kết nối iPhone với máy của con](https://dienmoc86.github.io/nhac-con/huong-dan.html#ket-noi-iphone) |
 
@@ -76,16 +76,18 @@ Cần máy tính Windows 10, Windows 11, hoặc máy Mac có macOS 13.5 trở l�
 
 Máy của con và máy của bố mẹ dùng chung một file, mở lên thì chọn máy này là của ai. Không cần máy tính hay USB: mở trang này bằng chính máy cần cài rồi bấm tải.
 
-1. Tải file `NhacCon-dien-thoai-2.6.apk`. Chrome hỏi "Tệp có thể gây hại": bấm **Vẫn tải xuống**.
+1. Tải file `NhacCon-dien-thoai-2.7.apk`. Chrome hỏi "Tệp có thể gây hại": bấm **Vẫn tải xuống**.
 2. Mở file vừa tải. Máy báo chưa được phép cài từ nguồn này: bấm **Cài đặt**, gạt bật **Cho phép từ nguồn này**, rồi quay lại và bấm **Cài đặt**.
 3. Mở app. Ở câu hỏi "Máy này là của ai?" chọn **Máy của con** hoặc **Máy của bố mẹ**.
 4. Trên máy của con: nhập tên con, chọn số giờ mỗi ngày và giờ ngủ, rồi bấm **Bật** ở từng dòng quyền. Hai dòng đầu là bắt buộc, ba dòng sau nên bật hết.
 
 [Hướng dẫn có hình cho từng bước](https://dienmoc86.github.io/nhac-con/huong-dan.html) (35 hình chụp màn hình).
 
-File đang là bản 2.6. Đang dùng bản cũ thì mở file mới rồi bấm **Cập nhật**, không cần gỡ. Mã PIN, số giờ và các máy đã kết nối vẫn giữ nguyên.
+File đang là bản 2.7. Đang dùng bản cũ thì mở file mới rồi bấm **Cập nhật**, không cần gỡ. Mã PIN, số giờ và các máy đã kết nối vẫn giữ nguyên.
 
-Mới ở bản 2.6: khi tivi LG chưa cho Nhắc Con điều khiển, điện thoại của bố mẹ nói rõ lý do và có nút **Hỏi lại**, thay vì báo tivi đang tắt. Cần tivi LG bản 1.1.2. Phần này còn mới, chưa được thử kỹ.
+Mới ở bản 2.7: điện thoại Android của bố mẹ có thêm phần kết nối với iPhone, iPad của con, bằng cách quét mã QR hiện trên máy đó. Phần này cần iPhone, iPad của con cài Nhắc Con bản 2.8. Bản đó chưa có trên App Store, nên lúc này phần này chưa dùng được. Phần này cũng chưa được thử trên iPhone, iPad thật.
+
+Từ bản 2.6: khi tivi LG chưa cho Nhắc Con điều khiển, điện thoại của bố mẹ nói rõ lý do và có nút **Hỏi lại**, thay vì báo tivi đang tắt. Cần tivi LG bản 1.1.2. Phần này còn mới, chưa được thử kỹ.
 
 ### Máy tính Windows của con
 
